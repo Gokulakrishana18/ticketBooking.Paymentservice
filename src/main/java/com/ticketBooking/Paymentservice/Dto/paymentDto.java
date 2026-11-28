@@ -9,9 +9,9 @@ import lombok.NoArgsConstructor;
 @AllArgsConstructor
 public class paymentDto {
 
-    private Long userID;
-    private Long movieID;
-    private String paymentType;
-    private String paymentId;
-    private double TotalAmount;
+    private String bookingId;
+    private Long userId;
+    private Double amount;
+    private String currency;
+    private String paymentMethod;
 }
